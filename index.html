@@ -56,9 +56,9 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-hei
 <style>
 .hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate}
 .hero .ph{position:absolute;inset:0;z-index:-2;background:#000}
-.hero .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(1.08);transform:scale(1.08);will-change:transform}
-.hero .ph::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(27,26,32,.25) 0%,rgba(27,26,32,.05) 30%,rgba(27,26,32,.55) 72%,var(--sky) 100%)}
-.hero .ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(200deg,rgba(213,212,218,0) 0%,rgba(139,92,255,.35) 38%,var(--vb) 75%,var(--vi) 100%);mix-blend-mode:multiply;opacity:.95}
+.hero .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);will-change:transform}
+.hero .ph::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(27,26,32,.92) 0%,rgba(27,26,32,.45) 12%,rgba(27,26,32,.08) 26%,rgba(27,26,32,.05) 30%,rgba(27,26,32,.55) 72%,var(--sky) 100%)}
+.hero .ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(27,26,32,.55) 0%,rgba(27,26,32,.2) 35%,rgba(27,26,32,0) 55%)}
 .hero .w{padding-bottom:clamp(40px,8vh,90px);padding-top:120px;width:100%;max-width:1400px}
 .big{font-size:clamp(40px,min(10vw,19svh),140px);text-transform:uppercase;line-height:.82}
 .big span{display:block}
@@ -67,6 +67,8 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-hei
 .hrow{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:end;margin-top:34px}
 .hrow p{margin:0;font-size:clamp(16px,1.4vw,19px);max-width:520px;color:#E6E5EC}
 .hrow p b{font-weight:700;color:#fff}
+.hrow .cta{justify-self:start}
+@media (max-width:820px){.hero .ph img{object-position:80% center}}
 .sig{width:130px;opacity:.9}
 .cta{display:inline-flex;align-items:center;gap:14px;background:var(--neon);color:var(--sky);text-decoration:none;font:800 15px/1 var(--disp);letter-spacing:.02em;text-transform:uppercase;padding:18px 26px;border-radius:999px;transition:transform .25s ease,box-shadow .25s ease}
 .cta:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 14px 40px rgba(228,255,26,.3)}
@@ -78,7 +80,7 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-hei
 .big span:nth-child(2){transition-delay:.12s}.big span:nth-child(3){transition-delay:.24s}
 </style>
 <header class="hero" id="top">
-  <div class="ph"><img id="hph" src="img/hero.jpg" alt="Blurred black-and-white shot of a cyclist racing past a coastal lighthouse"></div>
+  <div class="ph"><img id="hph" src="img/hero-formentor.jpg" alt="Black-and-white shot of a cyclist climbing the coastal road to the Formentor lighthouse"></div>
   <div class="w">
     <span class="k">Marketing &amp; Project Lead · Zurich</span>
     <h1 class="big" aria-label="Reach the top together">
@@ -111,12 +113,12 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-hei
 @media (max-width:820px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.num{padding:24px 18px 28px}}
 </style>
 <section aria-label="Brands and results">
-  <div class="proof" aria-label="Brands I have worked with"><div class="tick" id="tick"><span>YAJAR</span><span>Red Bull</span><span>Varlion</span><span>VisionApartments</span><span>Body Chief</span><span>8a.pl</span><span>Nutribox</span><span>noii</span><span>Wake Park Śląski</span></div></div>
+  <div class="proof" aria-label="Brands I have worked with"><div class="tick" id="tick"><span>YAJAR</span><span>Red Bull</span><span>Varlion</span><span>Heineken</span><span>VisionApartments</span><span>Rockstar</span><span>Body Chief</span><span>Valora</span><span>8a.pl</span><span>Alfies</span><span>Nutribox</span><span>Wake Park Śląski</span></div></div>
   <div class="w nums">
-    <div class="num"><b data-n="140" data-s="k">0</b><span>Facebook community grown at Body Chief</span></div>
-    <div class="num"><b data-n="25" data-p="+" data-s="%">0</b><span>year-on-year revenue growth during international expansion</span></div>
-    <div class="num"><b data-n="8">0</b><span>personalized diet programs launched at Nutribox</span></div>
-    <div class="num"><b data-n="12">0</b><span>people in the largest team I’ve led</span></div>
+    <div class="num"><b data-n="12">0</b><span>team members I led over five years</span></div>
+    <div class="num"><b data-n="37">0</b><span>brand partnerships built – independently and in-house</span></div>
+    <div class="num"><b data-n="13">0</b><span>years running my own business (2008–2021)</span></div>
+    <div class="num"><b data-n="2500">0</b><span>YAJAR jars sold every month across Switzerland – on the strategy I built</span></div>
   </div>
 </section>
 
@@ -292,7 +294,10 @@ h1,h2,h3{font-family:var(--disp);font-weight:800;letter-spacing:-.035em;line-hei
 
 <!-- SUMMIT -->
 <style>
-.sm{padding:clamp(90px,13vw,180px) 0 40px;position:relative;overflow:hidden;background:radial-gradient(120% 80% at 50% 110%,var(--vi) 0%,var(--sky) 60%)}
+.sm{padding:clamp(90px,13vw,180px) 0 40px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,var(--vi) 0%,#2C2244 22%,var(--sky) 45%,var(--sky) 100%)}
+.sm::before{content:"";position:absolute;top:0;bottom:0;right:0;height:100%;aspect-ratio:1;z-index:-2;background:url(img/summit.jpg) center/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 22%,#000 45%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 22%,#000 45%)}
+.sm::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(75% 60% at 100% 100%,rgba(61,30,122,.95) 0%,rgba(61,30,122,.55) 40%,rgba(61,30,122,0) 75%),linear-gradient(180deg,var(--vi) 0%,var(--vi) 7%,rgba(61,30,122,.85) 15%,rgba(61,30,122,.45) 27%,rgba(61,30,122,0) 42%)}
+@media (max-width:820px){.sm::before{left:0;width:100%;aspect-ratio:auto;background-position:62% 30%;-webkit-mask-image:none;mask-image:none;opacity:.55}.sm::after{background:radial-gradient(90% 45% at 100% 100%,rgba(61,30,122,.95) 0%,rgba(61,30,122,0) 75%),linear-gradient(180deg,var(--vi) 0%,var(--vi) 5%,rgba(61,30,122,.6) 15%,rgba(27,26,32,.45) 28%,rgba(27,26,32,.6) 60%,rgba(27,26,32,.3) 100%)}}
 .sm h2{font-size:clamp(64px,14vw,230px);text-transform:uppercase;line-height:.82}
 .sm h2 .n{color:var(--neon)}
 .sm h2 .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
@@ -359,7 +364,7 @@ const ROLES = [
  {c:'Creative',co:'Varlion GmbH',r:'Brand Experience & Creative Lead',img:'hl-varlion.jpg',url:'https://varlion.com',
   p:'Global racket-sports brand with 30+ years of engineering and design.',
   li:['Creative and visual direction across digital and offline','Full-cycle global website: concept, UX/UI, content, partners','International shoots, budgets and product launches','Led an international creative team']},
- {c:'Startup',co:'Nutribox.ch',r:'Marketing & Project Manager',img:'hl-nutribox.jpg',url:'https://nutribox.ch',
+ {c:'Startup',co:'Nutribox.ch',r:'Marketing & Project Manager',img:'hl-nutribox2.jpg',url:'https://nutribox.ch',
   p:'Healthy-food-tech startup delivering personalized meals around Zurich (pilot completed).',
   li:['Online ordering system with CRM and logistics','8 diet programs in 5 calorie variants','Partnerships with nutritionists and athletes','Investor pitch and Klim Up funding milestones']},
  {c:'Brand',co:'VisionApartments',r:'Brand & Creative Lead',img:'hl-visionapartments.jpg',url:'https://visionapartments.com',
@@ -374,7 +379,7 @@ const ROLES = [
  {c:'Energy',co:'Red Bull',r:'Team Leader Field Marketing',img:'hl-redbull.jpg',url:'https://www.redbull.com',
   p:'Growing the consumer base through the Wings Team and branded events.',
   li:['Recruited, coached and led the Wings Team','National events, sampling and third-party sport events','Relationships with local opinion leaders']},
- {c:'Founder',co:'HEKA Web & Design · Wake Park Śląski',r:'Founder & Marketing Manager',img:'hl-heka.jpg',
+ {c:'Founder',co:'HEKA Web & Design · Wake Park Śląski',r:'Founder & Marketing Manager',img:'hl-wakepark.jpg',
   p:'Creative agency for sports, tourism and real-estate clients – and founder of a wake park.',
   li:['Brand identities, websites and campaigns','Partnerships with Rockstar, Heineken, ILLY and HENDI','Events and a team of 9–12 people']}
 ];
@@ -383,19 +388,21 @@ tl.innerHTML = ROLES.map((x,i) => `<details class="role${x.now?' now':''}"${i===
 
 /* featured reel */
 const CASES = [
+ ['p30.jpg','Varlion','REGA · The future is here','International launch of REGA, Varlion’s new padel technology collection – “The Future is Here” campaign, key visuals and premium packaging rolled out across markets.','Product launch','left center'],
  ['p26.jpg','YAJAR × noii','Dates & More','A co-branded granola jar for a dating-app event: label, goodie-bag concept and flyer.','Co-branding'],
  ['p28.jpg','YAJAR','Suisse Caravan Salon','B2B booth for campsites and camper rentals – roll-ups, fridge and sampling.','Events'],
  ['p27.jpg','YAJAR','Label system','A modular jar-label family with Twist · Heat · Eat cues and QR codes.','Packaging'],
  ['p01.jpg','8a.pl × Scarpa','Ice-cold product shots','Studio-built campaign visual for technical mountaineering boots.','Campaign'],
  ['p15.jpg','Body Chief','Intermittent fasting launch','Influencer-led launch with Julia Wieniawa across stories and landing page.','Social'],
- ['p04.jpg','VisionApartments','Opening campaign','“Fully furnished apartments with service and style – opening soon!”','Real estate']
+ ['p32.jpg','VisionApartments','Glattbrugg opening','Launch of the new Glattbrugg building, end to end: marketing campaign, signage and wayfinding throughout the building, artwork for the apartments, press release and communication across every channel.','Opening']
 ];
-document.getElementById('strip').innerHTML = CASES.map((c,i) => `<article class="case"><span class="tg">${c[4]}</span><div class="im"><img src="img/${c[0]}" alt="${c[1]} – ${c[2]}" loading="lazy"></div><div class="meta"><span class="nn">${String(i+1).padStart(2,'0')}</span><h3>${c[1]} · ${c[2]}</h3><p>${c[3]}</p></div></article>`).join('');
+document.getElementById('strip').innerHTML = CASES.map((c,i) => `<article class="case"><span class="tg">${c[4]}</span><div class="im"><img src="img/${c[0]}" alt="${c[1]} – ${c[2]}" loading="lazy"${c[5] ? ` style="object-position:${c[5]}"` : ''}></div><div class="meta"><span class="nn">${String(i+1).padStart(2,'0')}</span><h3>${c[1]} · ${c[2]}</h3><p>${c[3]}</p></div></article>`).join('');
 
 /* archive */
 const P = [
+ ['p31.jpg','Varlion','REGA launch key visual','Campaigns'],['p30.jpg','Varlion','REGA premium packaging','Packaging'],
  ['p26.jpg','YAJAR × noii','“Dates & More” jar','Packaging'],['p27.jpg','YAJAR','Jar label system','Packaging'],['p28.jpg','YAJAR','Trade fair booth','Events'],['p29.jpg','YAJAR','Smart Fridge','Branding'],
- ['p01.jpg','8a.pl × Scarpa','Product visual','Campaigns'],['p02.jpg','Chef Construction','Website','Web'],['p03.jpg','Body Chief','Landing page','Web'],['p04.jpg','VisionApartments','Opening campaign','Campaigns'],
+ ['p01.jpg','8a.pl × Scarpa','Product visual','Campaigns'],['p02.jpg','Chef Construction','Website','Web'],['p03.jpg','Body Chief','Landing page','Web'],['p32.jpg','VisionApartments','Glattbrugg opening – lobby','Branding'],['p34.jpg','Nutribox','Branded take-away bags','Packaging'],['p33.jpg','Nutribox','“Ihr tägliches Set” social post','Campaigns'],['p04.jpg','VisionApartments','Opening campaign','Campaigns'],
  ['p05.jpg','8a.pl × Blue Ice','Social campaign','Campaigns'],['p06.jpg','Body Chief','Animated city story','Campaigns'],['p07.jpg','X-Sport','Anniversary banner','Print'],['p08.jpg','8a.pl','Seasonal visual','Campaigns'],
  ['p09.jpg','Body Chief','City-light poster','Print'],['p10.jpg','Lords of the Boards','Packaging','Packaging'],['p11.jpg','VisionApartments','Car wrap','Branding'],['p12.jpg','8a.pl × Hanwag','Product visual','Campaigns'],
  ['p13.jpg','VisionApartments','Winter booking','Print'],['p14.jpg','Bosco Studio','Neon sign','Branding'],['p15.jpg','Body Chief','Instagram stories','Campaigns'],['p16.jpg','Silesia Travel','Leaflet','Print'],
@@ -428,7 +435,7 @@ const words = [...say.querySelectorAll('.wd')];
 
 /* count-up numbers */
 const nums = [...document.querySelectorAll('[data-n]')];
-const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, n = +el.dataset.n, pre = el.dataset.p || '', suf = el.dataset.s || ''; io.unobserve(el); if (reduce) { el.textContent = pre + n + suf; return; } const t0 = performance.now(); const run = t => { const k = Math.min(1, (t - t0) / 1400), v = Math.round(n * (1 - Math.pow(1 - k, 3))); el.textContent = pre + v + suf; if (k < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); }), { threshold: .6 });
+const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const el = e.target, n = +el.dataset.n, pre = el.dataset.p || '', suf = el.dataset.s || ''; io.unobserve(el); if (reduce) { el.textContent = pre + n.toLocaleString('de-CH') + suf; return; } const t0 = performance.now(); const run = t => { const k = Math.min(1, (t - t0) / 1400), v = Math.round(n * (1 - Math.pow(1 - k, 3))); el.textContent = pre + v.toLocaleString('de-CH') + suf; if (k < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); }), { threshold: .6 });
 nums.forEach(n => io.observe(n));
 
 /* route line through the page */
@@ -480,6 +487,32 @@ document.getElementById('cp').addEventListener('click', () => {
   const done = () => { ok.textContent = 'Copied!'; setTimeout(() => ok.textContent = '', 2200); };
   if (navigator.clipboard) navigator.clipboard.writeText(m).then(done, () => ok.textContent = m); else ok.textContent = m;
 });
+}
+</script>
+<style>
+/* mobile polish */
+@media (max-width:820px){
+  .big{font-size:min(9vw,17svh)}
+  .rt h2,.wk h2,.tb h2{font-size:11vw}
+  .role h3{font-size:min(4.5vw,26px);overflow-wrap:break-word}
+  .role summary{gap:10px 14px}
+  .case .meta{grid-template-columns:1fr}
+  .case .nn{grid-row:auto;font-size:40px}
+  .case h3{font-size:min(5.4vw,24px);overflow-wrap:anywhere}
+  .mail .addr{font-size:min(4.3vw,22px);white-space:nowrap}
+}
+@media (max-width:620px){.nav li:nth-child(1){display:list-item}.nav ul{gap:12px}.nav ul a{font-size:11px;letter-spacing:.04em}}
+/* one photo treatment everywhere: dark navy-violet until hover / in view */
+:root{--tint:#6E6690}
+.card .im::after,.body figure::after{background:var(--tint);opacity:1}
+/* touch screens: tapped photos show their colours */
+.card .im.on img,.body figure.on img{filter:none;transform:scale(1.05)}
+.card .im.on::after,.body figure.on::after{opacity:0}
+</style>
+<script>
+/* touch screens: tap a photo to see it in colour, tap again to go back */
+if (matchMedia('(hover: none)').matches) {
+  document.querySelectorAll('.card .im, .body figure').forEach(el => el.addEventListener('click', () => el.classList.toggle('on')));
 }
 </script>
 </body>
